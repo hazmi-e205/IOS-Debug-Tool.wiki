@@ -8,5 +8,5 @@ Credit for Tools
 * [FindJava](https://android.googlesource.com/platform/sdk/+log/refs/heads/master/find_java) Thank's to [AOSP](https://source.android.com/)
 
 Credit for Libraries and APIs
-* [json-simple](https://code.google.com/archive/p/json-simple/) Thank's to [Yidong Fang](https://code.google.com/archive/p/json-simple/)
+* [json-simple](https://code.google.com/archive/p/json-simple/) Thank's to [Yidong Fang](https://github.com/fangyidong)
 * [Github API](https://developer.github.com/v3/) Thank's to [Github Developer](https://developer.github.com/)
